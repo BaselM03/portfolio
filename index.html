@@ -1,0 +1,130 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Basel Murad | Portfolio</title>
+  <meta name="description" content="Portfolio of Basel Murad — Computer Science & Cybersecurity student." />
+  <link rel="stylesheet" href="style.css" />
+</head>
+<body>
+  <!-- Navbar -->
+  <header>
+    <nav class="container">
+      <h1 class="brand">Basel Murad</h1>
+      <button id="navToggle" class="nav-toggle" aria-label="Toggle navigation">☰</button>
+      <ul id="navMenu" class="nav-menu">
+        <li><a href="#about">About</a></li>
+        <li><a href="#education">Education</a></li>
+        <li><a href="#experience">Experience</a></li>
+        <li><a href="#certifications">Certifications</a></li>
+        <li><a href="#contact">Contact</a></li>
+      </ul>
+    </nav>
+  </header>
+
+  <!-- Hero -->
+  <section class="hero">
+    <div class="container hero-inner">
+      <div class="hero-text">
+        <h2>Computer Science & Cybersecurity Student</h2>
+        <p>Senior at the University of Salford • interested in networking, security and penetration testing.</p>
+      </div>
+      <div class="hero-photo">
+        <img src="assets/profile.jpg" alt="Basel Murad" class="profile-img">
+      </div>
+    </div>
+  </section>
+
+  <!-- About -->
+  <section id="about" class="container">
+    <h2>About Me</h2>
+    <p>
+      Computer Science & Cyber Security student, trying my best to learn as much as possible,
+      and the process never stops as the more you learn the more you realize that you cannot learn everything.
+      My current objective is to gain more knowledge in networking and security. I am working now on many external
+      certifications and licenses as they are highly recommended for students to obtain knowledge and experience. 
+    </p>
+  </section>
+
+  <!-- Education -->
+  <section id="education" class="container">
+    <h2>Education</h2>
+    <div class="card">
+      <h3>University of Salford (UK)</h3>
+      <p>BSc (Hons) Computer Science & Cyber Security</p>
+      <p>Modules: Networking & Security, AI & Data Mining, Agile Software Engineering, Security Project and more.</p>
+    </div>
+  </section>
+
+  <!-- Experience -->
+  <section id="experience" class="container">
+    <h2>Experience</h2>
+    <div class="card">
+      <h3>Student Mentor</h3>
+      <p>CODED Academy • 2025</p>
+      <ul>
+        <li>Guided new students in the Cybersecurity track of the Unicode Program.</li>
+        <li>Provided support on labs, networking basics, and secure coding practices.</li>
+        <li>Helped organize discussions and peer-to-peer learning activities with the rest of teaching staff.</li>
+      </ul>
+    </div>
+  </section>
+
+  <!-- Licenses & Certifications -->
+  <section id="certifications" class="container">
+    <h2>Licenses & Certifications</h2>
+    <div class="certs-grid">
+      <div class="card">
+        <h3>Introduction to Computer Networks for Non-Techies</h3>
+        <p>Udemy • July 2025</p>
+        <div class="cert-container">
+          <a href="assets/NETWORKINGCERT.jpg" target="_blank" rel="noreferrer">
+            <img src="assets/NETWORKINGCERT.jpg" alt="Networking Certificate" class="cert-img" />
+          </a>
+        </div>
+      </div>
+      <div class="card">
+        <h3>Cyber Security Track – Unicode Program</h3>
+        <p>CODED Academy • August 2025</p>
+        <div class="cert-container">
+          <a href="assets/coded.jpg" target="_blank" rel="noreferrer">
+            <img src="assets/coded.jpg" alt="Coded Cybersecurity Certificate" class="cert-img" />
+          </a>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- Contact -->
+  <footer>
+    <section id="contact" class="container">
+      <h2>Contact</h2>
+      <p><strong>Email:</strong> <a href="mailto:ibaselabi@gmail.com">ibaselabi@gmail.com</a></p>
+      <p><strong>Phone:</strong> <a href="tel:+96596646949">+965 96646949</a></p>
+      <p><strong>LinkedIn:</strong> <a href="https://www.linkedin.com/in/basel-murad-7a529a320" target="_blank" rel="noreferrer">Basel Murad</a></p>
+    </section>
+    <div class="container">
+      <p>© 2025 Basel Murad</p>
+    </div>
+  </footer>
+
+  <script src="script.js"></script>
+  <script>
+    // mobile nav + smooth scroll
+    const navToggle = document.getElementById('navToggle');
+    const navMenu = document.getElementById('navMenu');
+    navToggle.addEventListener('click', () => navMenu.classList.toggle('open'));
+    document.querySelectorAll('a[href^="#"]').forEach(a => {
+      a.addEventListener('click', e => {
+        const target = document.querySelector(a.getAttribute('href'));
+        if (target) {
+          e.preventDefault();
+          target.scrollIntoView({ behavior: 'smooth', block: 'start' });
+          navMenu.classList.remove('open');
+        }
+      });
+    });
+  </script>
+</body>
+</html>
